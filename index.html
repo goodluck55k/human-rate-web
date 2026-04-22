@@ -1,0 +1,55 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你会说人话吗？</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card" aria-label="人话率测试卡片">
+      <header class="hero">
+        <p class="eyebrow">娱乐测试</p>
+        <h1>你会说人话吗？</h1>
+        <p class="subtitle">测测这段话到底有没有“人味”</p>
+      </header>
+
+      <label class="input-label" for="inputText">输入你想检测的文本</label>
+      <textarea id="inputText" placeholder="比如：今天我改了三版方案，晚上又被拉去开会，真的有点崩溃。"></textarea>
+
+      <button id="checkBtn" class="check-btn" type="button">检测一下</button>
+
+      <section id="resultCard" class="result-card" hidden>
+        <p class="result-title">你的测试结果</p>
+
+        <div class="score-panel">
+          <span class="score-label">人话率</span>
+          <strong id="humanRate" class="score-value"></strong>
+        </div>
+
+        <div class="metrics" aria-label="维度结果">
+          <article class="metric-chip">
+            <span class="metric-name">套话浓度</span>
+            <strong id="clicheLevel" class="metric-value"></strong>
+          </article>
+          <article class="metric-chip">
+            <span class="metric-name">情绪表达</span>
+            <strong id="emotionLevel" class="metric-value"></strong>
+          </article>
+          <article class="metric-chip">
+            <span class="metric-name">细节程度</span>
+            <strong id="detailLevel" class="metric-value"></strong>
+          </article>
+        </div>
+
+        <p class="roast"><span>测试结论</span><em id="roastText"></em></p>
+      </section>
+
+      <p class="disclaimer">仅供娱乐，别太当真。</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
